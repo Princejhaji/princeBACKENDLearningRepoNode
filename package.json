@@ -1,0 +1,17 @@
+{
+  "name": "chaiorcodebackend",
+  "version": "1.0.0",
+  "description": "Going to finish this to the complete end",
+  "keywords": [
+    "Js",
+    "node",
+    "prince"
+  ],
+  "license": "ISC",
+  "author": "Prince Jha",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
