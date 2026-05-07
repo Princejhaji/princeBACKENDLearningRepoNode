@@ -24,6 +24,16 @@
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "mongodb": "^7.2.0",
-    "mongoose": "^9.5.0"
-  }
+    "mongoose": "^9.6.1",
+    "mongoose-aggregate-paginate": "^2.0.2",
+    "v2": "^0.0.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Princejhaji/princeBACKENDLearningRepoNode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Princejhaji/princeBACKENDLearningRepoNode/issues"
+  },
+  "homepage": "https://github.com/Princejhaji/princeBACKENDLearningRepoNode#readme"
 }
